@@ -4776,5 +4776,28 @@ button:focus-visible {
 }
 
 
+/* ========================================
+   CONTACT FORM STATUS
+======================================== */
+
+.form-status {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: left;
+    min-height: 22px;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.contact-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
 
 

@@ -53,18 +53,14 @@ if (menuToggle && navLinks) {
 
 // Masukkan EmailJS credentials awak di sini.
 
-const EMAILJS_PUBLIC_KEY = "MASUKKAN_PUBLIC_KEY_AWAK";
-
+const EMAILJS_PUBLIC_KEY = "YNbZrmjNpWkefy2we";
 const EMAILJS_SERVICE_ID = "service_p5akkkp";
-
-const EMAILJS_TEMPLATE_ID = "MASUKKAN_TEMPLATE_ID_AWAK";
-
+const EMAILJS_TEMPLATE_ID = "template_6w28o68";
 
 const emailJSConfigured =
-    EMAILJS_PUBLIC_KEY !== "MASUKKAN_PUBLIC_KEY_AWAK" &&
+    EMAILJS_PUBLIC_KEY !== "" &&
     EMAILJS_SERVICE_ID !== "" &&
-    EMAILJS_TEMPLATE_ID !== "MASUKKAN_TEMPLATE_ID_AWAK";
-
+    EMAILJS_TEMPLATE_ID !== "";
 
 if (window.emailjs && emailJSConfigured) {
 
@@ -198,7 +194,6 @@ if (contactForm) {
 
 const projectData = {
 
-
     /* -------------------------------------------------
        DESIGNIQUE
     ------------------------------------------------- */
@@ -215,58 +210,42 @@ const projectData = {
             "Designique is a web-based system developed for Fashion Design students at Kolej Vokasional Sepang. The system provides a platform for students to create, organise and manage their fashion design portfolios. It also includes clothing ordering and purchasing features for customers, bringing portfolio management and customer order processes together in one platform.",
 
         objectives: [
-
             "To provide a digital platform for Fashion Design students to create and manage their portfolios.",
-
             "To organise fashion design portfolios and related information systematically.",
-
             "To provide customers with a platform to browse and order clothing.",
-
             "To streamline portfolio management and clothing ordering processes."
-
         ],
 
         features: [
-
             "Fashion design portfolio creation and management.",
-
             "Digital presentation of students' fashion designs.",
-
             "Clothing browsing and ordering.",
-
             "Customer purchasing functionality."
-
         ],
 
         contribution:
             "Contributed to the development of Designique, a web-based platform that supports fashion portfolio management and customer clothing orders. My involvement focused on developing the system as a digital solution for Fashion Design students and their customers.",
 
         technologies: [
-
             "HTML",
             "CSS",
             "JavaScript",
             "Web Development"
-
         ],
 
         images: [
-
             {
                 src: "images/projects/designique/cover.png",
                 caption: "Designique Homepage"
             },
-
             {
                 src: "images/projects/designique/dashboard.png",
                 caption: "Designique Dashboard"
             },
-
             {
                 src: "images/projects/designique/portfolio.png",
                 caption: "Portfolio Management"
             }
-
         ]
 
     },
@@ -288,75 +267,55 @@ const projectData = {
             "JomExplore Malaysia is an interactive quiz application designed to introduce users to destinations across Malaysia. Users can explore Malaysian places by guessing destinations based on pictures through an engaging quiz experience. The application is developed using HTML, CSS and JavaScript, with Progressive Web App (PWA) capabilities.",
 
         objectives: [
-
             "To introduce users to interesting destinations across Malaysia.",
-
             "To create an interactive learning experience through picture-based destination quizzes.",
-
             "To encourage users to discover Malaysian tourism locations in an engaging way.",
-
             "To provide a web application with Progressive Web App capabilities."
-
         ],
 
         features: [
-
             "User login and registration.",
-
             "Interactive destination guessing quiz using pictures.",
-
             "How to Play guide for users.",
-
             "Quiz result and score display.",
-
             "Progressive Web App (PWA) support."
-
         ],
 
         contribution:
             "Developed JomExplore Malaysia as an interactive destination quiz application. My involvement included developing the user interface, implementing the quiz experience and creating the login, registration, home, How to Play, quiz and result pages using HTML, CSS and JavaScript. PWA capabilities were also incorporated into the application.",
 
         technologies: [
-
             "HTML",
             "CSS",
             "JavaScript",
             "Progressive Web App (PWA)"
-
         ],
 
         images: [
-
             {
                 src: "images/projects/jomexploremalaysia/login.png",
                 caption: "Login Page"
             },
-
             {
                 src: "images/projects/jomexploremalaysia/register.png",
                 caption: "Registration Page"
             },
-
             {
                 src: "images/projects/jomexploremalaysia/home.png",
                 caption: "Home Page"
             },
-
             {
                 src: "images/projects/jomexploremalaysia/howtoplay.png",
                 caption: "How to Play Guide"
             },
-
             {
                 src: "images/projects/jomexploremalaysia/quiz.png",
                 caption: "Destination Guessing Quiz"
             },
-
             {
                 src: "images/projects/jomexploremalaysia/result.png",
                 caption: "Quiz Result"
             }
-
         ]
 
     },
@@ -378,49 +337,35 @@ const projectData = {
             "HERS is a digital system developed to manage female students' menstrual records and congregational prayer attendance at Kolej Vokasional Kuala Selangor. The project focuses on introducing a more organised digital approach to record management.",
 
         objectives: [
-
             "To digitise the management of female students' menstrual records.",
-
             "To support the management of congregational prayer attendance.",
-
             "To improve the organisation of student records.",
-
             "To introduce a digital solution for the intended school management processes."
-
         ],
 
         features: [
-
             "Digital menstrual record management.",
-
             "Prayer attendance management.",
-
             "Administrative record management."
-
         ],
 
         contribution:
             "Led the HERS innovation project, focusing on the development of a digital system for managing female students' menstrual records and congregational prayer attendance at Kolej Vokasional Kuala Selangor.",
 
         technologies: [
-
             "System Development",
             "Digital Record Management"
-
         ],
 
         images: [
-
             {
                 src: "images/projects/hers/dashboard.png",
                 caption: "HERS Dashboard"
             },
-
             {
                 src: "images/projects/hers/qr.png",
                 caption: "HERS QR Interface"
             }
-
         ]
 
     },
@@ -442,54 +387,39 @@ const projectData = {
             "Durian Radar is an innovation project that aims to help users locate durian stalls through community reports while providing information about durian freshness status. The concept focuses on connecting users with useful location and freshness information.",
 
         objectives: [
-
             "To help users discover durian stalls through a digital platform.",
-
             "To provide a way for users to share community reports.",
-
             "To present information about durian freshness status.",
-
             "To make durian stall discovery more convenient for users."
-
         ],
 
         features: [
-
             "Durian stall location information.",
-
             "Community reporting.",
-
             "Durian freshness status information."
-
         ],
 
         contribution:
             "Participated in the Durian Radar innovation project, which focused on developing a digital solution to help users locate durian stalls and access community-reported durian freshness information.",
 
         technologies: [
-
             "Web Application",
             "Digital Information System"
-
         ],
 
         images: [
-
             {
                 src: "images/projects/durian-radar/admin.png",
                 caption: "Admin Interface"
             },
-
             {
                 src: "images/projects/durian-radar/homepage.png",
                 caption: "Homepage"
             },
-
             {
                 src: "images/projects/durian-radar/laporkan.png",
                 caption: "Report Interface"
             }
-
         ]
 
     },
@@ -511,37 +441,25 @@ const projectData = {
             "Co-Art is an e-commerce website developed to showcase and sell artwork created by Animation students at Kolej Vokasional Kuala Selangor. The platform provides an online marketplace where students can display their creative works and customers can browse and purchase artwork.",
 
         objectives: [
-
             "To provide an online platform to showcase students' artwork.",
-
             "To create a digital marketplace for Animation students.",
-
             "To allow customers to browse available artwork.",
-
             "To support the online purchasing of student-created artwork."
-
         ],
 
         features: [
-
             "Online artwork showcase.",
-
             "Artwork browsing.",
-
             "Student creative work presentation.",
-
             "Online purchasing concept."
-
         ],
 
         contribution:
             "Developed an e-commerce website to showcase and sell artwork created by Animation students at Kolej Vokasional Kuala Selangor. The project focused on creating an online marketplace for student artwork.",
 
         technologies: [
-
             "Web Development",
             "E-Commerce"
-
         ],
 
         images: []
@@ -550,42 +468,53 @@ const projectData = {
 
 
     /* -------------------------------------------------
-       E-COMPETENCY
+       TECHDKA
     ------------------------------------------------- */
 
-    ecompetency: {
+    techdka: {
 
-        title: "E-Competency",
+        title: "TechDKA",
 
-        category: "SYSTEM PROJECT",
+        category: "WORDPRESS WEBSITE MANAGEMENT",
 
-        subtitle: "Project details to be updated",
+        subtitle: "Website Audit & Optimization",
 
         overview:
-            "This section is reserved for the E-Competency project. The project overview will be updated with the system's purpose and background.",
+            "TechDKA is the official digital portal for the Diploma in Computer Technology programme at Kolej Vokasional Kuala Selangor. The project involved conducting a basic WordPress website audit, reviewing website security and performance, and implementing minor maintenance improvements.",
 
         objectives: [
-
-            "Project objectives will be added once the project details are finalised."
-
+            "To evaluate the website's basic security and accessibility.",
+            "To identify outdated WordPress plugins and themes.",
+            "To analyse website performance on mobile and desktop devices.",
+            "To improve website maintenance through plugin updates and caching."
         ],
 
         features: [
-
-            "Project features will be updated."
-
+            "WordPress dashboard management.",
+            "Active theme and plugin review.",
+            "HTTPS status checking.",
+            "WordPress endpoint accessibility checking.",
+            "Website performance analysis using PageSpeed Insights.",
+            "Plugin updating and caching configuration."
         ],
 
         contribution:
-            "Project responsibilities and individual contributions will be updated once the project information is available.",
+            "Conducted a basic WordPress website audit for TechDKA. Reviewed the active Astra theme and installed plugins, identified outdated components, updated the Elementor plugin, installed LiteSpeed Cache, checked HTTPS and WordPress endpoint accessibility, and evaluated mobile and desktop performance using PageSpeed Insights.",
 
         technologies: [
-
-            "To be updated"
-
+            "WordPress",
+            "Elementor",
+            "Astra Theme",
+            "LiteSpeed Cache",
+            "PageSpeed Insights"
         ],
 
-        images: []
+        images: [
+            {
+                src: "images/projects/techdka/cover.png",
+                caption: "TechDKA Official Website Homepage"
+            }
+        ]
 
     }
 
@@ -1135,6 +1064,39 @@ document.addEventListener("keydown", function (event) {
     }
 
 });
+
+
+/* =====================================================
+   14. PWA SERVICE WORKER
+===================================================== */
+
+if ("serviceWorker" in navigator) {
+
+    window.addEventListener("load", function () {
+
+        navigator.serviceWorker.register("./service-worker.js")
+
+            .then(function (registration) {
+
+                console.log(
+                    "PWA Service Worker registered:",
+                    registration.scope
+                );
+
+            })
+
+            .catch(function (error) {
+
+                console.error(
+                    "PWA registration failed:",
+                    error
+                );
+
+            });
+
+    });
+
+}
 
 
 /* =====================================================
